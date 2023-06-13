@@ -14,6 +14,8 @@ Storage pricing:
 - $0.04 / 100k reads
 - $0.5 / 100k writes 
 
+--------------------
+Firestore storage https://console.cloud.google.com/appengine/quotadetails?authuser=0&project=coh3-stats-prod
 
 
 
